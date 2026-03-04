@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bailotv Support</title>
+  <style>
+    :root {
+      --bg: #f5efe4;
+      --panel: rgba(255, 255, 255, 0.72);
+      --panel-border: rgba(82, 58, 32, 0.14);
+      --text: #20160f;
+      --muted: #6b5848;
+      --accent: #b76533;
+      --accent-soft: #f1d7c2;
+      --shadow: 0 24px 60px rgba(45, 28, 11, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(183, 101, 51, 0.2), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(113, 145, 122, 0.18), transparent 32%),
+        linear-gradient(135deg, #f8f3eb 0%, #efe3d3 100%);
+    }
+
+    .card {
+      width: min(100%, 720px);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--panel-border);
+      border-radius: 28px;
+      padding: 48px;
+      background: var(--panel);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: auto -120px -120px auto;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(183, 101, 51, 0.18), transparent 70%);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(183, 101, 51, 0.12);
+    }
+
+    h1 {
+      margin: 24px 0 12px;
+      font-size: clamp(2.5rem, 6vw, 4.75rem);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    p {
+      margin: 0;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .support-box {
+      margin-top: 32px;
+      padding: 22px 24px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(82, 58, 32, 0.1);
+    }
+
+    .label {
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 700;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      max-width: 34rem;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 32px 24px;
+        border-radius: 24px;
+      }
+
+      h1 {
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">
+      <span class="dot"></span>
+      Support Center
+    </div>
+
+    <h1>Bailotv Support</h1>
+    <p>For help, contact us anytime.</p>
+
+    <section class="support-box" aria-label="Support email">
+      <div class="label">Email</div>
+      <a href="mailto:help.bailotv@gmail.com">help.bailotv@gmail.com</a>
+    </section>
+
+    <p class="footer-note">We are available to assist with questions, account help, and general support whenever you need it.</p>
+  </main>
+</body>
+</html>
